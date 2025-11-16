@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-black text-white antialiased;
+  margin: 0;
+  padding: 0;
+}
+
+/* Nice gradient background */
+.bg-grid {
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    rgba(148, 163, 184, 0.35) 1px,
+    transparent 0
+  );
+  background-size: 24px 24px;
+}
